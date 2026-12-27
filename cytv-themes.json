@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/allanrob800-blip/tv-home",
+  "themes": [
+    {
+      "id": "github:allanrob800-blip/tv-home:horizon",
+      "title": "Horizon",
+      "themeVersion": "1.0.0",
+      "path": "webos/distributions/horizon/1.0.0/cytv-theme.json",
+      "sha256": "d338989bcdd0d0bbdcd78ef9df629fc848ddc2207276556d7e2515cf7ef74806"
+    }
+  ]
+}
