@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "themeApiVersion": 1,
+  "id": "github:allanrob800-blip/tv-home:horizon",
+  "title": "Horizon",
+  "description": "Accueil sobre inspir\u00e9 de l'Apple TV : dock translucide, grandes tuiles et paysages naturels qui d\u00e9filent en fondu.",
+  "author": { "name": "tv-home contributors", "url": "https://github.com/allanrob800-blip/tv-home" },
+  "themeVersion": "1.0.0",
+  "layout": {
+    "preset": "dock-grid",
+    "columns": 6,
+    "spacingScale": 1,
+    "textScale": 1,
+    "focusScale": 1.1,
+    "allowColumnOverride": true,
+    "motion": "classic",
+    "inputs": "menu"
+  },
+  "defaults": { "wallpaperAssetId": "wallpaper", "dim": 0, "accent": "#ffffff" },
+  "assets": [
+    { "id": "wallpaper", "path": "assets/wallpaper.jpg", "mediaType": "image/jpeg", "width": 1920, "height": 1080 },
+    { "id": "preview", "path": "assets/preview.jpg", "mediaType": "image/jpeg", "width": 960, "height": 540 }
+  ],
+  "wallpaperVideo": { "variants": [ { "quality": "1080p", "path": "assets/wallpaper-1080p.mp4" } ] },
+  "previewAssetId": "preview",
+  "license": { "identifier": "MIT AND CC-BY-SA-4.0", "textPath": "LICENSE.txt", "creditsPath": "CREDITS.txt" }
+}

@@ -1,0 +1,20 @@
+Thème Horizon : CSS et configuration sous licence MIT (LICENSE.txt).
+
+Photos (Wikimedia Commons). Modifications : recadrage 16:9, réduction en 1920x1080,
+haut et bas assombris, montage en fondu enchaîné.
+assets/wallpaper-1080p.mp4 (photos 1 à 5), assets/wallpaper.jpg (photo 1) et
+assets/preview.jpg (photo 1) sont diffusés sous CC BY-SA 4.0 :
+https://creativecommons.org/licenses/by-sa/4.0/
+
+1. 2015 Spullersee im Lechquellengebirge - Böhringer Friedrich - CC BY-SA 3.0 AT
+   https://commons.wikimedia.org/wiki/File:2015_Spullersee_im_Lechquellengebirge.jpg
+2. Cirrus front over Austnesfjorden, Lofoten, 2015 April - Ximonic (Simo Räsänen) - CC BY-SA 3.0
+   https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austv%C3%A5g%C3%B8ya,_Lofoten,_Norway,_2015_April.jpg
+3. 2014 Paczków, staw - Jacek Halicki - CC BY-SA 3.0
+   https://commons.wikimedia.org/wiki/File:2014_Paczk%C3%B3w,_staw.jpg
+4. Manneporte en soir - Jörg Braukmann - CC BY-SA 4.0
+   https://commons.wikimedia.org/wiki/File:Manneporte_en_soir.jpg
+5. Breathtaking beauty of Dzukou Valley (edit) - Samudra Bikash Hazarika, retouche Deri - CC BY-SA 4.0
+   https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg
+
+Les logos visibles dans preview.jpg appartiennent à leurs propriétaires.
